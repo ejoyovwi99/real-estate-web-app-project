@@ -37,6 +37,74 @@ h1 {
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
 }
 
+/* Search Section Styles */
+.search-section {
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+  padding: 0 2rem;
+}
+
+.search-container {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Search Form Grid Layout */
+.search-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  align-items: end;
+}
+
+/* Form Group Styles */
+.form-group {
+  margin-bottom: 0;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Search Button Styles */
+.search-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  height: fit-content;
+}
+
+.search-btn:hover {
+  background-color: #2980b9;
+}
+
+/* Search Results Counter */
+.search-results {
+  margin-top: 1rem;
+  color: #7f8c8d;
+  font-style: italic;
+}
+
 /* Grid container for property cards */
 .properties-container {
   display: grid;
@@ -88,6 +156,15 @@ h1 {
   font-weight: bold;
   color: #e74c3c;
   margin: 0 0 1rem 0;
+}
+
+/* Location styling */
+.property-location {
+  color: #7f8c8d;
+  margin: 0 0 1rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 /* Container for feature icons and text */
@@ -268,5 +345,9 @@ h1 {
 
   .review-date {
     margin-top: 0.3rem;
+  }
+
+  .search-form {
+    grid-template-columns: 1fr;
   }
 }

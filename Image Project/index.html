@@ -13,10 +13,68 @@
   <body>
     <header>
       <div class="logo-container">
-        <img src="Assets/logo.png" alt="Dream Homes Logo" class="logo" />
+        <img src="Assets\ave_ logo.jpg" alt="ave realtors" class="logo" />
       </div>
       <h1>Featured Properties</h1>
     </header>
+    <!-- search section -->
+    <section class="search-section">
+      <div class ="search-container">
+        <form id="searchForm" class="search-form">
+          <div class="form-group">
+            <label for="searchInput">Search Properties:</label>
+            
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by location, price, or type..."
+      />
+          </div>
+          <!-- price Filter-->
+          <div class="form-group">
+            <label for="priceRange">Max Price:</label>
+            <select id="priceRange">
+              <option value="">All Prices</option>
+              <option value="500000"> $500,000</option>
+              <option value="750000"> $750,000</option>
+              <option value="1000000"> $1,000,000</option>
+              <option value="2000000">$2,000,000</option>
+            </select>
+          </div>
+          <!-- bedroom filter-->
+          <div class="form-group">
+            <label for="bedrooms">Bedrooms:</label>
+            <select id="bedrooms">
+              <option value="">Any</option>
+              <option value="1">1+</option>
+              <option value="2">2+</option>
+              <option value="3">3+</option>
+              <option value="4">4+</option>
+              <option value="5">5+</option>
+            </select>
+          </div>
+          <!-- property type filter-->
+          <div class="form-group">
+            <label for="propertyType">Property Type:</label>
+            <select id="propertyType">
+              <option value="">All Types</option>
+              <option value="apartment">Apartment</option>
+              <option value="house">House</option>
+              <option value="condo">Condo</option>
+              <option value="villa">Villa</option>
+              <option value="penthouse">Penthouse</option>
+            </select>
+          </div>
+          <!-- search button-->
+          <button type="submit" class="search-btn"><i class="fas fa-search"></i> Search</button>
+        </form>
+        <!-- search result counter-->
+        <div class="search-results" id="searchResults">
+          </div>
+    </section>
+    <!-- properties  grid container -->
+     <div class="properties-container" id="propertiesContainer"></div>
+
 
     <div class="properties-container" id="propertiesContainer">
       <!-- Property cards will be populated by JavaScript -->
